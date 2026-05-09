@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.nguyentruonganlab.twa",
+    "sha256_cert_fingerprints": [
+      "D3:9C:CE:6E:8C:33:50:1A:A4:19:C6:38:13:0F:9B:BE:90:84:09:DD:92:F7:15:FC:62:05:C0:32:16:C6:B6:9E"
+    ]
+  }
+}]
